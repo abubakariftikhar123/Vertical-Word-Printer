@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+
+void print(char word, int size)
+{
+    for (int i = 0; i < size; i++)
+    {
+        cout << word[i] << endl;
+    }
+}
+
+int main()
+{
+    char word[100];
+
+    cin >> word;
+
+    int size = 0;
+
+    while (word[size] != '\0')
+    {
+        size++;
+    }
+
+    printVertical(word, size);
+
+    return 0;
+}
